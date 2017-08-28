@@ -1,0 +1,59 @@
+<h2><a href="http://dknife.github.io">강영민 홈페이지로 돌아가기</a></h2>
+
+###2017-2학기 동명대학교 게임공학과
+
+### 게임수학
+--------------------------------
+
+수업의 목표: 게임과 3차원 콘텐츠 제작에 필요한 수학적 지식을 이해한다.
+
+
+[[성적확인|2016_GM_Scores]]
+
+#### 강의 교재
+
+게임프로그래머를 위한 수학과 OpenGL 프로그래밍 - 강영민 - GS인터비전
+
+#### 과제 
+
+과제 1: 
+
+
+#### 수시고사
+
+수시 1: 
+
+-----------------------------------------
+
+[게임수학 구현 코드]
+
+
+#### 강의 노트 
+
+[강의 1 - 강의 소개]
+(https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec1_Intro.pdf)
+
+[강의 2 - 벡터 기초]
+(https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec2_Vector.pdf)
+
+[강의 3 - 벡터 연산]
+(https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec3_VectorOperations.pdf)
+
+[강의 4 - 행렬]
+(https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec4_Matrix.pdf)
+
+[강의 5 - 변환]
+(https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec5_Transform.pdf)
+
+[강의 6 - 사원수(quaternions)]
+(https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec6_Quaternion.pdf)
+
+[강의 7 - 조명]
+(https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec7_Lighting.pdf)
+
+[강의 8 - 충돌의 감지]
+
+
+------------------
+
+
