@@ -45,6 +45,22 @@ print("array length = ", len(a))
 # ex07 : print all elements in the array
 for i in range(0, len(a)) :
     print("a[",i,"]=", a[i])
+
+
+# ex08 : vector dot product
+def vDot(u, w) :
+    dotProduct = 0;
+    if len(u) is len(w) :
+        for i in range(0, len(u)) :
+            dotProduct += u[i]*w[i]
+    return dotProduct
+
+
+a = [1,1,2]
+b = [3,2,2]
+c = vDot(a,b)
+print(c)
+
 ```
 
 #### 참고
