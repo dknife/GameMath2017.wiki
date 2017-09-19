@@ -1,17 +1,16 @@
 ``` python
-
 import numpy as np
 
-# ex 1. print a message
+# ex 1 - print a message
 print("hello world")
 
-# ex 2. variables
+# ex 2 - variables
 a = 1.0
 b = 3
 c = a+b
 print(a+b)
 
-# ex 3. list
+# ex 3 - list
 a = [1,2,3]
 b = [2,3,4]
 print(a[1])
@@ -23,11 +22,11 @@ for i in range(0,3) :
 c = a + b
 print(c)
 
-# ex 4 more list example
+# ex 4 - more list example
 for i in range(0, len(c)) :
     print("c[", i, "] = ", c[i])
 
-# ex 5 element-wise add
+# ex 5 - element-wise add
 
 def elementAdd(a1, a2) :
     sum = []
@@ -46,13 +45,14 @@ c = elementAdd(a,b)
 for i in range(0, len(c)) :
     print("c[", i, "] = ", c[i])
 
+# ex 6 - two-dimensional array
 x = [[1,2,3], [4,5,6]]
 for i in range(0,2) :
     for j in range(0,3) :
         print(i, j)
         print(x[i][j])
 
-
+# ex 7 - dot product
 print("dot =", np.dot(x[0], x[1]))
 
 ```
