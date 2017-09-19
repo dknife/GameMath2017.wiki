@@ -1,4 +1,55 @@
 ``` python
+
+# ex 01 : print
+print("hello world")
+
+# ex 02 : variable
+a = 5.2
+b = 1
+c = a+b
+print(c)
+
+
+# ex03 : function
+def add(a, b):
+    c = a+b
+    return c
+
+print(add(a,b))
+print(add(1,1))
+print(add(2,1))
+print(add(3,2))
+
+# ex04 : if-else
+scoreA = 95
+scoreB = 95
+if scoreA > scoreB :
+    print("A wins")
+elif scoreA < scoreB :
+    print("B wins")
+else :
+    print("draw")
+
+
+# ex05 : for-statement
+sum = 0;
+for i in range(1, 1001, 3):
+    print(i)
+    sum += i;
+print(sum)
+
+# ex06 : array
+a = [1,2,3,4,5,6,7]
+print("array length = ", len(a))
+
+# ex07 : print all elements in the array
+for i in range(0, len(a)) :
+    print("a[",i,"]=", a[i])
+```
+
+#### 참고
+
+``` python
 import numpy as np
 
 # ex 1 - print a message
