@@ -14,6 +14,13 @@
 
 게임프로그래머를 위한 수학과 OpenGL 프로그래밍 - 강영민 - GS인터비전
 
+
+#### 실습 환경
+
+[Python](https://www.python.org/downloads/) download and install
+
+[PyCharm IDE](https://www.jetbrains.com/pycharm/download/#section=windows) download and install
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가? (수요일 분반)
