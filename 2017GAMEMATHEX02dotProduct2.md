@@ -32,12 +32,12 @@ def TriangleInfo(A, B, C) :
     print("thetaA = ",thetaA)
 
     thetaB = Angle(A,B,C)
-    print("thetaA = ", thetaB)
+    print("thetaB = ", thetaB)
 
     thetaC = Angle(A,C,B)
-    print("thetaA = ", thetaC)
+    print("thetaC = ", thetaC)
 
-    print(thetaA+thetaB+thetaC)
+    print("angle sum = ", thetaA+thetaB+thetaC)
 
 
 
