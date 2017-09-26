@@ -40,6 +40,7 @@
 
 [[실습 2 - 내적과 사잇각 구하기|2017GAMEMATHEX02dotProduct]]
 
+[[실습 3 - 삼각형 내각들 구하기와 각 꼭지점에서 변에 내린 수선의 발 구하기|2017GAMEMATHEX02dotProduct2]]
 
 #### 강의 노트 
 
