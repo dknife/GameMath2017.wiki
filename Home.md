@@ -38,6 +38,8 @@
 
 [[실습 1 - 간단한 파이썬 코딩|2017GAMEMATHEX01PY]]
 
+[[실습 2 - 내적과 사잇각 구하기|2017GAMEMATHEX02dotProduct]]
+
 
 #### 강의 노트 
 
