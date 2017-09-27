@@ -40,9 +40,12 @@
 
 [[실습 1 - 간단한 파이썬 코딩|2017GAMEMATHEX01PY]]
 
-[[실습 2 - 내적과 사잇각 구하기|2017GAMEMATHEX02dotProduct]]
+[[실습 2-01 - 내적과 사잇각 구하기 01분반|2017GAMEMATHEX02dotProduct]]
+
+[[실습 2-02 - 내적과 사잇각 구하기 02분반|2017GAMEMATHEX02dotProduct02]]
 
 [[실습 3 - 삼각형 내각들 구하기와 각 꼭지점에서 변에 내린 수선의 발 구하기|2017GAMEMATHEX02dotProduct2]]
+
 
 #### 강의 노트 
 
