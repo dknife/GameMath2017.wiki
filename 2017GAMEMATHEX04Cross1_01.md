@@ -1,6 +1,5 @@
 ``` python
 
-
 import math
 
 def Dot(u, v) :
@@ -30,22 +29,24 @@ def Cross(u, v) :
     # u = u0, u1, u2
     # v = v0, v1, v2
     # uxv = u1v2-u2v1, u2v0-u0v2, u0v1-u1v0
-    res.append(u[1] * v[2] - u[2] * v[1])
-    res.append(u[2] * v[0] - u[0] * v[2])
-    res.append(u[0] * v[1] - u[1] * v[0])
+    for i in range(0,3) :
+        res.append(u[(i+1)%3] * v[(i+2)%3] -
+                   u[(i+2)%3] * v[(i+1)%3])
     return res
 
-a = [1,0,0]
-b = [0,1,0]
-
-c = Cross(a,b)
-
-P1 = [1,1,1]
-P2 = [1,2,4]
-P3 = [-3,4,2]
-
-# Compute Area of the Triangle(P1, P2, P3)
 
 
+P1 = [0,0,0]
+P2 = [2,0,0]
+P3 = [0,2,0]
+
+def TriangleArea(p1, p2, p3) :
+    u = Vector(p1,p2)
+    v = Vector(p1,p3)
+    uxv = Cross(u,v)
+    return 0.5*Norm(uxv)
+
+
+print("Area = ", TriangleArea(P1, P2, P3))
 
 ```
