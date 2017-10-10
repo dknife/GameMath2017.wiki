@@ -48,6 +48,8 @@
 
 [[실습 3-02 - 삼각형 내각들 구하기와 각 꼭지점에서 변에 내린 수선의 발 구하기 02분반|2017GAMEMATHEX02dotProduct2_02]]
 
+[[실습 4-01 - 외적의 이해 (삼각형 면적) 01분반|2017GAMEMATHEX04Cross1_01]]
+
 #### 강의 노트 
 
 [강의 1 - 강의 소개](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec1_Intro.pdf)
