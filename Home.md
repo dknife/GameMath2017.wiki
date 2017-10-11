@@ -54,6 +54,8 @@
 
 [[실습 4-02 - 외적의 이해 (외적 계산) 02분반|2017GAMEMATHEX04Cross1_02]]
 
+[[실습 4-03 - 외적의 이해 (삼각혁 면적) 02분반|2017GAMEMATHEX04AreaWithCross_02]]
+
 #### 강의 노트 
 
 [강의 1 - 강의 소개](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec1_Intro.pdf)
