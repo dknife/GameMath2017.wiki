@@ -58,7 +58,7 @@
 
 [강의 2 - 벡터 기초](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec2_vector.pdf)
 
-[강의 3 - 벡터 연산](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec3_vectorOperations.pdf)
+[강의 3 - 벡터 연산]()
 
 [강의 4 - 행렬](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec4_Matrix.pdf)
 
