@@ -23,18 +23,20 @@ def Cross(u,v) :
     res[2] = u[0]*v[1]-u[1]*v[0]
     return res
 
-u = [1,1,0]
-v = [1,1,0]
 
-c = Cross(u,v)
+def TriangleArea(p1, p2, p3) :
+    u   = Vector(p1,p2)
+    v   = Vector(p1,p3)
+    uxv = Cross(u,v)
+    area= 0.5*Norm(uxv)
+    return area
 
-p1 = [0,0,0]
-p2 = [1,0,0]
-p3 = [0,1,0]
 
-TriangleArea(p1,p2,p3)
 
-print(c)
+p1 = [0,1,0]
+p2 = [1,0,5]
+p3 = [0,1,-5]
 
+print("area=", TriangleArea(p1,p2,p3))
 
 ```
