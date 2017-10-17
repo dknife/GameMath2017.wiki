@@ -64,7 +64,7 @@
 
 [강의 3 - 벡터 연산](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec3_vectorOperations.pdf)
 
-[강의 4 - 행렬](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec4_Matrix.pdf)
+[강의 4 - 행렬](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec4_matrix.pdf)
 
 [강의 5 - 변환](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec5_Transform.pdf)
 
