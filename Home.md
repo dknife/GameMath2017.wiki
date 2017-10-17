@@ -56,6 +56,9 @@
 
 [[실습 4-03 - 외적의 이해 (삼각형 면적) 02분반|2017GAMEMATHEX04AreaWithCross_02]]
 
+[[실습 5-01 - 벡터 연산 정리 01분반|2017GAMEMATHEX05VectorOperations_01]]
+
+
 #### 강의 노트 
 
 [강의 1 - 강의 소개](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec1_Intro.pdf)
