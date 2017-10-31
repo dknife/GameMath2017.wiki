@@ -60,6 +60,8 @@
 
 [[실습 6-01 - numpy 활용 행렬, 벡터 연산|2017GAMEMATHEX06NUMPY]]
 
+[[실습 6-02 - numpy 벡터, 행렬 (01분반)|2017GameMath06NumpyClass01]]
+
 
 #### 강의 노트 
 
