@@ -58,6 +58,8 @@
 
 [[실습 5-01 - 벡터 연산 정리 01분반|2017GAMEMATHEX05VectorOperations_01]]
 
+[[실습 6-01 - numpy 활용 행렬, 벡터 연산|2017GAMEMATHEX06NUMPY]]
+
 
 #### 강의 노트 
 
