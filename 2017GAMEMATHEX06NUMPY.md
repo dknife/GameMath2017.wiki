@@ -1,6 +1,6 @@
 ``` python
 import numpy as np
-import math
+
 
 A = np.array(
     [[1,2,3],
