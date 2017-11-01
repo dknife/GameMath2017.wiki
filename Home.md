@@ -64,6 +64,7 @@
 
 [[실습 6-02 - numpy 벡터, 행렬 (01분반)|2017GameMath06NumpyClass01]]
 
+[[실습 6-02 - numpy 벡터, 행렬 (02분반)|2017GameMath06NumpyClass02]]
 
 #### 강의 노트 
 
