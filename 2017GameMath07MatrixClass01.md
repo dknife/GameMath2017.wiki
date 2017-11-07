@@ -10,7 +10,7 @@ A = np.array([
 detA = np.linalg.det(A)
 print(detA)
 
-Ainv = np.linalg.inv(A)
-print(detA*Ainv)
+Ainv = np.linalg.inv(A) # compute A**-1
+print(detA*Ainv)  # adjoint matrix of A
 
 ```
