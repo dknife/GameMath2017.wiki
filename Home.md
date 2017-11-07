@@ -68,6 +68,8 @@
 
 [[실습 6-02 - numpy 벡터, 행렬 (02분반)|2017GameMath06NumpyClass02]]
 
+[[실습 7-01 - 행렬의 이해 2(01분반)|2017GameMath07MatrixClass01]]
+
 #### 강의 노트 
 
 [강의 1 - 강의 소개](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec1_Intro.pdf)
