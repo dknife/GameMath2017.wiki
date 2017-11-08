@@ -70,6 +70,9 @@
 
 [[실습 7-01 - 행렬의 이해 2(01분반)|2017GameMath07MatrixClass01]]
 
+[[실습 7-02 - 연립방정식 풀이(02분반)|2017GameMath07MatrixClass02]]
+
+
 #### 강의 노트 
 
 [강의 1 - 강의 소개](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec1_Intro.pdf)
