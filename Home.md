@@ -76,6 +76,8 @@
 
 [[참고 - matplotlib의 scatter|2017GameMath_MatplotlibSample]]
 
+[[실습 8-01 - 회전행렬 적용(01분반)|2017GameMath08Rotation01]]
+
 
 #### 강의 노트 
 
