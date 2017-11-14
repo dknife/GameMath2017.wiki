@@ -74,6 +74,8 @@
 
 [[실습 7-03 - 행렬식의 이해(02분반)|2017GameMath07MatrixClass0202]]
 
+[[참고 - matplotlib의 scatter|2017GameMath_MatplotlibSample]]
+
 
 #### 강의 노트 
 
