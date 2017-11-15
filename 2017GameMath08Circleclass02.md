@@ -6,6 +6,9 @@ p1 = np.array([1,0])
 # R = cos -sin
 #     sin  cos
 
+def drawPoint(p, color) :
+    plt.scatter(p[0], p[1], c=color)
+
 def Rotation(degree) :
     angle = math.radians(degree)
     R = np.array([
@@ -13,15 +16,15 @@ def Rotation(degree) :
         [math.sin(angle), math.cos(angle)]])
     return R
 
-plt.scatter( 0, 0, c='r')
-plt.scatter( 5, 5, c='r')
-plt.scatter(-5,-5, c='r')
+drawPoint( [0, 0], 'r')
+drawPoint( [5, 5], 'r')
+drawPoint([-5,-5], 'r')
 
-plt.scatter( p1[0], p1[1], c = 'b')
+drawPoint(p1, 'b')
 
 for i in range(10, 360, 10) :
     P = Rotation(i).dot(p1)
-    plt.scatter(P[0], P[1], c='g')
+    drawPoint(P, 'g')
 
 plt.grid(True)
 plt.show()
