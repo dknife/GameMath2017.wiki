@@ -86,6 +86,8 @@
 
 [[실습 8-05 - 회전행렬 (02분반)|2017GameMath08Rotation01class02]]
 
+[[실습 8-05 - 회전행렬로 원 그리기 (02분반)|2017GameMath08Circleclass02]]
+
 
 #### 강의 노트 
 
