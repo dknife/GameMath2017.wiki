@@ -28,8 +28,8 @@ plt.plot([0, 1], [0, 0], color='r', linestyle='-', linewidth=2)
 plt.plot([0, 0], [0, 1], color='g', linestyle='-', linewidth=2)
 
 R = np.array([
-    [1,-2],
-    [1,2]])
+    [-1,-2],
+    [-1,2]])
 
 for i in range(len(points)) :
     P = R.dot(points[i])
@@ -42,10 +42,10 @@ plt1 = plt.plot([0, u[0]], [0, u[1]], color='r', linestyle='-.', linewidth=2)
 plt2 = plt.plot([0, v[0]], [0, v[1]], color='g', linestyle='-.', linewidth=2)
 
 line,  = plt.plot([0,1,0,0], [0,0,0,1], color='k', linestyle='-', linewidth=2)
-
+scat  = plt.scatter(points[:,0], points[:,1],  c='red')
 t = 0
 def update(frame) :
-    global R, t, line
+    global R, t, line, scat, points
 
     t += 0.01
     if t > 1.0 :
@@ -54,9 +54,19 @@ def update(frame) :
     u = [R[0][0]*t + 1.0*(1.0-t), R[1][0]*t]
     v = [R[0][1]*t, R[1][1]*t + 1.0*(1.0-t)]
 
+    M = np.array([
+        [u[0], v[0]],
+        [u[1], v[1]]
+    ])
+
+    P = np.ones((len(points), 2))
+    for i in range(len(points)) :
+        P[i] = M.dot(points[i])
+    scat.set_offsets(P)
+
     line.set_xdata([0, u[0], 0, v[0]])
     line.set_ydata([0, u[1], 0, v[1]])
-    return line,
+    return line, scat
 
 animation  = FuncAnimation(fig, update, interval = 10, frames=500, blit=True)
 plt.grid(True)
