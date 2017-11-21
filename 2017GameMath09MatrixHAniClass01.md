@@ -18,6 +18,7 @@ def drawPoints(pList, color) :
 
 drawPoint([0,0], 'r')
 
+# homogeneous coordinate (x,y,w)
 points = np.array([[0,0.5,1], [0.125,0.375,1], [0.25, 0.25,1],
                    [0.375, 0.125,1], [0.5,0.0,1],
                    [0.625,0.125,1], [0.75,0.25,1], [0.875, 0.375,1], [1.0,0.5,1],
@@ -27,11 +28,33 @@ drawPoints(points, 'b')
 plt.plot([0, 1], [0, 0], color='r', linestyle='-', linewidth=2)
 plt.plot([0, 0], [0, 1], color='g', linestyle='-', linewidth=2)
 
+
+angle1 = math.radians(20)
 dx, dy = 1, 1
-R = np.array([
-    [ 1, 0, dx],
-    [ 0, 1, dy],
-    [ 0, 0, 1]])
+angle2 = math.radians(10)
+#R = np.array([
+#    [ 0, -1, dx],
+#    [ 1,  0, dy],
+#    [ 0,  0, 1]])
+
+# rotation
+rotate1 = np.array([
+    [ math.cos(angle1), -math.sin(angle1), 0],
+    [ math.sin(angle1),  math.cos(angle1), 0],
+    [ 0,  0, 1]])
+
+rotate2 = np.array([
+    [ math.cos(angle2), -math.sin(angle2), 0],
+    [ math.sin(angle2),  math.cos(angle2), 0],
+    [ 0,  0, 1]])
+
+
+translate = np.array([
+    [ 1,  0, dx],
+    [ 0,  1, dy],
+    [ 0,  0, 1]])
+
+R = rotate2.dot(translate.dot(rotate1))
 
 for i in range(len(points)) :
     P = R.dot(points[i])
@@ -40,12 +63,13 @@ for i in range(len(points)) :
 print("detR =", np.linalg.det(R))
 u = R.dot([1,0,1])
 v = R.dot([0,1,1])
-plt1 = plt.plot([dx, u[0]], [dy, u[1]], color='r', linestyle='-.', linewidth=2)
-plt2 = plt.plot([dx, v[0]], [dy, v[1]], color='g', linestyle='-.', linewidth=2)
+plt1 = plt.plot([R[0][2], u[0]], [R[1][2], u[1]], color='r', linestyle='-.', linewidth=2)
+plt2 = plt.plot([R[0][2], v[0]], [R[1][2], v[1]], color='g', linestyle='-.', linewidth=2)
 
 line,  = plt.plot([0,1,0,0], [0,0,0,1], color='k', linestyle='-', linewidth=2)
 scat  = plt.scatter(points[:,0], points[:,1],  c='red')
 t = 0
+
 def update(frame) :
     global R, t, line, scat, points, dx, dy
 
@@ -55,8 +79,8 @@ def update(frame) :
 
     u = [R[0][0]*t + 1.0*(1.0-t), R[1][0]*t]
     v = [R[0][1]*t, R[1][1]*t + 1.0*(1.0-t)]
-    a = dx*t
-    b = dy*t
+    a = R[0][2]*t
+    b = R[1][2]*t
     M = np.array([
         [u[0], v[0], a],
         [u[1], v[1], b],
