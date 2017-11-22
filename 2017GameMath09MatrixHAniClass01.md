@@ -30,31 +30,14 @@ plt.plot([0, 0], [0, 1], color='g', linestyle='-', linewidth=2)
 
 
 angle1 = math.radians(20)
-dx, dy = 1, 1
+dx, dy = 0.1, 0.2
 angle2 = math.radians(10)
-#R = np.array([
-#    [ 0, -1, dx],
-#    [ 1,  0, dy],
-#    [ 0,  0, 1]])
+R = np.array([
+    [ 1, 0, dx],
+    [ 0, 1, dy],
+    [ 0, 0, 1]])
 
-# rotation
-rotate1 = np.array([
-    [ math.cos(angle1), -math.sin(angle1), 0],
-    [ math.sin(angle1),  math.cos(angle1), 0],
-    [ 0,  0, 1]])
-
-rotate2 = np.array([
-    [ math.cos(angle2), -math.sin(angle2), 0],
-    [ math.sin(angle2),  math.cos(angle2), 0],
-    [ 0,  0, 1]])
-
-
-translate = np.array([
-    [ 1,  0, dx],
-    [ 0,  1, dy],
-    [ 0,  0, 1]])
-
-R = rotate2.dot(translate.dot(rotate1))
+print(R)
 
 for i in range(len(points)) :
     P = R.dot(points[i])
