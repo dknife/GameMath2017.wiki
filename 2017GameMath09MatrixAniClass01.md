@@ -28,8 +28,8 @@ plt.plot([0, 1], [0, 0], color='r', linestyle='-', linewidth=2)
 plt.plot([0, 0], [0, 1], color='g', linestyle='-', linewidth=2)
 
 R = np.array([
-    [-1,-2],
-    [-1,2]])
+    [1,-2],
+    [2,1]])
 
 for i in range(len(points)) :
     P = R.dot(points[i])
@@ -71,4 +71,5 @@ def update(frame) :
 animation  = FuncAnimation(fig, update, interval = 10, frames=500, blit=True)
 plt.grid(True)
 plt.show()
+
 ```
