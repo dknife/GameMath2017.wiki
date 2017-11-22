@@ -96,7 +96,7 @@
 
 #### 변환
 
-[[실습 9-01 - 행렬의 이해 애니메이션(01분반)|2017GameMath09MatrixAniClass01]]
+[[실습 9-01 - 행렬의 이해 애니메이션(01,02분반)|2017GameMath09MatrixAniClass01]]
 
 [[실습 9-02 - 행렬의 이해 애니메이션 - 동차좌표계(01분반)|2017GameMath09MatrixHAniClass01]]
 
