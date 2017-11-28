@@ -104,6 +104,8 @@
 
 [[실습 10-01 - 복소수의 이해(01,02분반)|2017GameMath10ComplexBasic]]
 
+[[실습 10-01b - 복소수의 이해2(01,02분반)|2017GameMath10ComplexBasicb]]
+
 [[실습 10-01 - 복소수와 회전(01,02분반)|2017GameMath10ComplexRotation]]
 
 [[실습 10-02 - 복소수 변환 애니메이션(01,02분반)|2017GameMath10ComplexAni]]
