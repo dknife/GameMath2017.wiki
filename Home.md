@@ -116,6 +116,9 @@
 
 [[실습 11-01 - 사원수 회전 기초(01,02분반)|2017GameMath11Quaternion]]
 
+[[실습 11-02 - 사원수 회전(01,02분반)|2017GameMath11Quaternion2]]
+
+
 #### 강의 노트 
 
 [강의 1 - 강의 소개](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec1_Intro.pdf)
