@@ -63,7 +63,7 @@ c = math.cos(math.radians(270))
 s = math.sin(math.radians(270))
 
 p = makeQuaternion(0, [1,1,0])
-q = makeQuaternion(c, s*[0,0,1])
+q = makeQuaternion(c, s*np.array([0,0,1]))
 
 pq = multQuaternion(q,p)
 print(pq)
